@@ -8,8 +8,7 @@ I'm a Machine Learning & Robotics engineer based in Berlin. I am quite passionat
 - Location: Berlin, Germany 🇩🇪
 - Education: M.Sc. in Automation & Robotics
 - Experience: ~2 years across ML, robotics & autonomous driving
-- Expertise: MOT · Trajectory Prediction · GNN · VLM · Robot Learning · Transformers · Kalman Filters · Uncertainty Quantification · Sensor Fusion
-- Currently Learning: Vision-Language Models (VLMs) · Vision-Language-Action Models (VLAs) · SLAM
+- Expertise: MOT · Trajectory Prediction · GNN · VLM · Robot Learning · Transformers · Kalman Filters · Uncertainty Quantification · Sensor Fusion · Vision-Language Models (VLMs) · Vision-Language-Action Models (VLAs) · SLAM
 
 ## Skills
 
